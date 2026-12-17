@@ -1,0 +1,4 @@
+@import 'tailwindcss/theme.css' layer(theme) prefix(ssm);
+@import 'tailwindcss/utilities.css' layer(utilities) prefix(ssm);
+@import '@pterodactyl/sdk/theme.css';
+@source './**/*.{ts,tsx}';

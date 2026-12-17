@@ -1,0 +1,34 @@
+{
+  "$schema": "./node_modules/@pterodactyl/sdk/manifest.schema.json",
+  "id": "server-swap-monitor",
+  "name": "Server Swap Monitor",
+  "version": "0.3.1",
+  "requires": {
+    "panel": ">=2.0.0-stable <3.0.0-dev",
+    "sdk": ">=2.0.0-stable <3.0.0-dev",
+    "php": "^8.3"
+  },
+  "description": "Real-time per-server RAM and swap monitoring using secure node-side cgroup collectors.",
+  "provider": "ServerSwapMonitor\\ServerSwapMonitorProvider",
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "ssm",
+    "screens": [
+      {
+        "id": "main",
+        "area": "server",
+        "path": "server-swap-monitor",
+        "nav": {
+          "label": "Server Swap Monitor"
+        },
+        "permission": [
+          "ext.server-swap-monitor.view"
+        ]
+      }
+    ],
+    "views": [
+      "server.stats"
+    ]
+  }
+}

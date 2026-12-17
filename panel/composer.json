@@ -1,0 +1,12 @@
+{
+    "description": "Real-time per-server RAM and swap monitoring using secure node-side cgroup collectors.",
+    "autoload": {
+        "psr-4": {
+            "ServerSwapMonitor\\": "src/"
+        }
+    },
+    "config": {
+        "autoloader-suffix": "ServerSwapMonitorExtension"
+    },
+    "license": "MIT"
+}

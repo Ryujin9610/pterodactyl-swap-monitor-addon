@@ -1,0 +1,23 @@
+node_modules/
+vendor/
+dist/
+.env
+.env.*
+*.bak
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.sql
+*.sql.gz
+*.tar.gz
+*.pteroext
+__pycache__/
+*.pyc
+development-backups/
+credentials/
+secrets/
+
+# Local upstream Panel development checkout
+/.panel/
