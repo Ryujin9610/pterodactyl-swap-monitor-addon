@@ -8,7 +8,7 @@ A native Pterodactyl Panel 2.0 extension providing per-server RAM and swap monit
 
 > **Beta software:** Back up your Panel before installation. This release has been tested with Pterodactyl Panel 2.0.0 stable. Other versions have not been independently validated.
 
-**AI Disclaimer:** This project was developed with the assistance of OpenAI's ChatGPT and tested by its maintainer. AI-generated code may contain errors or unexpected behavior.
+**Warning:** This project was made with AI assistance. Review and verify the code before use.
 
 ## Features
 
